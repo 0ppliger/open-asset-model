@@ -1,4 +1,4 @@
-module github.com/owasp-amass/open-asset-model
+module github.com/0ppliger/open-asset-model
 
 go 1.19
 
